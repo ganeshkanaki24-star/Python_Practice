@@ -82,3 +82,7 @@ df["leader_tenure_group"] = (
     df["leader_tenure_group"].fillna("Unknown")
 )
 
+# Q15. Export the final engineered dataset to a new CSV file without the DataFrame index.
+df.to_csv("final_engineered_dataset.csv", index=False)
+
+print("File exported successfully!")
