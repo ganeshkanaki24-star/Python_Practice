@@ -36,3 +36,10 @@ print(continent_count)
 top_5 = df["country_long"].value_counts().head(5)
 print(top_5)
 
+# Q8. Create is_top_10_military with 1 for military rank 1–10 and 0 otherwise. Treat missing values as 0.
+#using the military_power instead of military_rank since military_rank is not present in the dataset
+df["is_top_10_military"] = (
+    df["military_power"].between(1, 10)
+    .fillna(False)
+    .astype(int)
+)
