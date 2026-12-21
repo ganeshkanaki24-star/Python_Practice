@@ -48,3 +48,8 @@ df["is_top_10_military"] = (
 leaders = df[df["power_start_year"] > 2020]
 
 print(leaders)
+
+# Q10. Find the continent with the lowest average military rank.
+avg_rank = df.groupby("continent")["military_power"].mean()
+
+print(avg_rank.idxmin())
