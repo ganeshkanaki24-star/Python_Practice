@@ -31,3 +31,8 @@ continent_count = df["continent"].value_counts()
 
 print(continent_count)
 
+# Q7. Find the top 5 countries by billionaire record count.
+
+top_5 = df["country_long"].value_counts().head(5)
+print(top_5)
+
