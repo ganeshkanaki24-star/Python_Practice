@@ -20,3 +20,8 @@ df["leader_experience"] = pd.cut(
     labels=["Beginner", "Intermediate", "Experienced"],
     right=False
 )
+
+# Q5. Display all billionaire records where country_long is India.
+india = df[df["country_long"] == "India"]
+
+print(india)
