@@ -53,3 +53,10 @@ print(leaders)
 avg_rank = df.groupby("continent")["military_power"].mean()
 
 print(avg_rank.idxmin())
+
+# Q11. Create city_country by joining city and country_long with a comma and space.
+df["city_country"] = (
+    df["city"].fillna("") + ", " +
+    df["country_long"].fillna("")
+)
+
