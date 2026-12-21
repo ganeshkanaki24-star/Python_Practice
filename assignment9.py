@@ -25,3 +25,9 @@ df["leader_experience"] = pd.cut(
 india = df[df["country_long"] == "India"]
 
 print(india)
+
+# Q6. Count billionaire records in each continent.
+continent_count = df["continent"].value_counts()
+
+print(continent_count)
+
