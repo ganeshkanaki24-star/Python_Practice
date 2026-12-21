@@ -60,3 +60,7 @@ df["city_country"] = (
     df["country_long"].fillna("")
 )
 
+# Q12. Count the number of unique political leader names.
+unique_count = df["political_leader"].nunique()
+
+print(unique_count)
