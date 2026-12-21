@@ -43,3 +43,8 @@ df["is_top_10_military"] = (
     .fillna(False)
     .astype(int)
 )
+
+# Q9. Find leaders whose current tenure started after 2020.
+leaders = df[df["power_start_year"] > 2020]
+
+print(leaders)
