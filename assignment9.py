@@ -10,3 +10,13 @@ df["power_start_year"] = pd.to_numeric(
     errors="coerce"
 ).astype("Int64")
 
+# Q3. Calculate years_in_power using 2026.
+df["years_in_power"] = 2026 - df["power_start_year"]
+
+# Q4. Create leader_experience with Beginner, Intermediate and Experienced. Handle missing values.
+df["leader_experience"] = pd.cut(
+    df["years_in_power"],
+    bins=[-float("inf"), 5, 11, float("inf")],
+    labels=["Beginner", "Intermediate", "Experienced"],
+    right=False
+)
