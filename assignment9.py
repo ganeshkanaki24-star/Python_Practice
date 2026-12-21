@@ -64,3 +64,9 @@ df["city_country"] = (
 unique_count = df["political_leader"].nunique()
 
 print(unique_count)
+
+# Q13. Display all records where currency is USD, ignoring case differences.
+usd = df[df["currency"].str.upper() == "USD"]
+
+print(usd)
+
