@@ -70,3 +70,15 @@ usd = df[df["currency"].str.upper() == "USD"]
 
 print(usd)
 
+# Q14. Create leader_tenure_group with Short, Medium, Long and Unknown for missing values.
+df["leader_tenure_group"] = pd.cut(
+    df["years_in_power"],
+    bins=[-float("inf"), 5, 11, float("inf")],
+    labels=["Short", "Medium", "Long"],
+    right=False
+).astype("object")
+
+df["leader_tenure_group"] = (
+    df["leader_tenure_group"].fillna("Unknown")
+)
+
